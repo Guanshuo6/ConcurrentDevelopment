@@ -1,5 +1,7 @@
 # Lab Five - Dining Philosophers
-
+Github link: https://github.com/Guanshuo6/ConcurrentDevelopment/tree/main/Lab05/Lab05
+Student name : Feng Guanshuo
+Student number: C00278723
 ## Project description
 
 This Go program demonstrates the Dining Philosophers problem using five goroutines and five buffered channels as binary semaphores. Each philosopher thinks, acquires two forks, eats, and releases both forks. Resource ordering prevents the deadlock in the original template.
