@@ -2,7 +2,7 @@
 
 **Student name:** Feng Guanshuo  
 **Student number:** C00278723  
-**GitHub repository:** https://github.com/Guanshuo6/ConcurrentDevelopment
+**GitHub repository:** https://github.com/Guanshuo6/ConcurrentDevelopment/tree/main/Lab01
 
 ## Overview
 
