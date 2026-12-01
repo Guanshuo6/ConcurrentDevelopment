@@ -1,5 +1,7 @@
 # Lab 6 – Producer–Consumer Problem
-
+Githublink : https://github.com/Guanshuo6/ConcurrentDevelopment/tree/main/Lab06/lab-six-producer-consumer
+Student name : Feng Guanshuo
+Student number : C00278723
 ## Overview
 This C++11 project implements a bounded, thread-safe FIFO buffer for the producer–consumer problem. It completes the supplied course template. The demonstration uses 100 threads (50 producers and 50 consumers), a buffer with capacity 20, and 10 events per producer. All 500 events are consumed before the program exits.
 
