@@ -1,5 +1,5 @@
  Lab Four - Reusable Barrier
-Student name: Feng Guanshuo Student number: C00278723 Git link:https://github.com/Guanshuo6/ConcurrentDevelopment
+Student name: Feng Guanshuo Student number: C00278723 Git link:https://github.com/Guanshuo6/ConcurrentDevelopment/tree/main/Lab04
  Overview
 
 This lab implements a reusable barrier in Go to synchronise multiple goroutines. The barrier ensures that all goroutines finish Part A before any goroutine starts Part B. The same barrier can be used repeatedly without creating a new barrier for each round.
