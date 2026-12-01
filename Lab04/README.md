@@ -1,18 +1,18 @@
-# Lab Four - Reusable Barrier
-
-## Overview
+ Lab Four - Reusable Barrier
+Student name: Feng Guanshuo Student number: C00278723 Git link:https://github.com/Guanshuo6/ConcurrentDevelopment
+ Overview
 
 This lab implements a reusable barrier in Go to synchronise multiple goroutines. The barrier ensures that all goroutines finish Part A before any goroutine starts Part B. The same barrier can be used repeatedly without creating a new barrier for each round.
 
 The implementation is based on the supplied `barrierStruct.go` template and addresses the two tasks described in `barrier2.go` by Dr. Joseph Kehoe.
 
-## Objectives
+ Objectives
 
 - Replace the mutex-protected counter with an atomic variable using `sync/atomic`.
 - Convert the original single-use barrier into a reusable barrier.
 - Test the barrier with multiple goroutines over multiple rounds.
 
-## Implementation
+ Implementation
 
 The barrier uses an `atomic.Int64` counter and two unbuffered channels. No explicit mutex is used in the barrier.
 
@@ -24,12 +24,12 @@ The barrier uses an `atomic.Int64` counter and two unbuffered channels. No expli
 
 The demonstration uses five goroutines and three rounds. Each round calls the same barrier twice: once between Part A and Part B, and once after Part B to synchronise the start of the next round. All participating goroutines must call the barrier the same number of times, in the same order. If a participant fails to arrive, the other goroutines will remain blocked.
 
-## Requirements
+ Requirements
 
 - Go 1.22 or later
 - No external dependencies
 
-## How to Run
+ How to Run
 
 From the project directory:
 
@@ -49,7 +49,7 @@ The output order within each part may vary because goroutines run concurrently. 
 All rounds completed successfully.
 ```
 
-## Testing
+ Testing
 
 Run the automated tests with the race detector:
 
@@ -59,13 +59,13 @@ go test -race -count=10 -timeout=30s ./...
 
 The tests exercise the barrier for 100 rounds with 1, 2, 5 and 10 goroutines. They check the ordering of Part A and Part B, the separation of consecutive rounds, and the final counter value. The race detector checks for data races during the test runs. Race detection requires a supported platform and a C compiler with cgo enabled. To run without the race detector, use `go test ./...`.
 
-## Files
+Files
 
 - `barrierStruct.go` - Reusable barrier implementation and demonstration, with English comments explaining the changes.
 - `barrierStruct_test.go` - Automated tests for repeated barrier use.
 - `go.mod` - Go module configuration.
 - `README.md` - Project documentation.
 
-## Conclusion
+Conclusion
 
 The original barrier has been extended into a reusable two-gate barrier using atomic counter operations and unbuffered channels. This allows goroutines to synchronise repeatedly without using an explicit mutex or mixing the arrival and departure phases of consecutive barrier calls.
