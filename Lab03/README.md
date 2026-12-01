@@ -1,6 +1,6 @@
 Student name: Feng Guanshuo
 Student number: C00278723
-Git link:https://github.com/Guanshuo6/ConcurrentDevelopment
+Git link:https://github.com/Guanshuo6/ConcurrentDevelopment/tree/main/Lab03
 1. Barrier.go
 
 This program creates 10 goroutines.
