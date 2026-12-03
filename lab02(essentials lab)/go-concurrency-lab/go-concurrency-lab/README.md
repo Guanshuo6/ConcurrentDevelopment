@@ -2,7 +2,7 @@
 
 Student ID:    C00278723
 Student Name: Feng Guanshuo
-Git Repository Link:
+Git Repository Link: https://github.com/Guanshuo6/ConcurrentDevelopment/blob/main/lab02(essentials%20lab)/go-concurrency-lab/go-concurrency-lab
 
 ## Overview
 
